@@ -2,7 +2,7 @@
 title = "hire"
 description = "backend engineering, on contract. go services on postgres and gcp, from the design doc to a running environment."
 template = "hire.html"
-updated = 2026-10-28
+updated = 2026-11-27
 
 [extra]
 available_from = "december"
@@ -24,18 +24,19 @@ body = "postgres schema design, reversible migrations, and the tricky parts: mon
 
 [[extra.scope]]
 title = "cloud, ci and integrations"
-body = "gcp and cloud run via terraform, ci with lint and vulnerability checks, and adapters for payments, sms and suppliers."
+body = "gcp and cloud run via terraform, ci with lint and vulnerability checks, and adapters for payments, sms, couriers and suppliers."
 
 [extra.work]
-name = "Srilin Electronics"
+name = "pcbkaro"
+url = "https://pcbkaro.com"
 year = "2026"
-status = "delivered"
-summary = "an india-first electronics procurement platform. it prices customer boms across digi-key, mouser, element14 and robu, with indian customs duty and gst baked into the landed cost."
+status = "live"
+summary = "an india-first electronics procurement platform. customers order parts, bare boards and assembly in one cart: boms are priced live across digi-key, mouser and element14 with indian customs duty and gst in the landed cost, and orders are paid online, gst-invoiced and shipped across india."
 stats = [
-  { n = "28", label = "go modules" },
-  { n = "~149k", label = "lines of go" },
-  { n = "85", label = "postgres tables" },
-  { n = "187", label = "test files" },
+  { n = "33", label = "go modules" },
+  { n = "~325k", label = "lines of go" },
+  { n = "149", label = "postgres tables" },
+  { n = "476", label = "test files" },
 ]
 
 [extra.method]

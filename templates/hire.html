@@ -40,7 +40,7 @@
     {% set w = x.work %}
     <div class="hire-work">
       <div class="hire-work-head">
-        <h3>{{ w.name }}</h3>
+        <h3>{% if w.url %}<a href="{{ w.url }}" target="_blank" rel="noopener">{{ w.name }}</a>{% else %}{{ w.name }}{% endif %}</h3>
         <span class="mono">{{ w.year }} &middot; {{ w.status }}</span>
       </div>
       <p>{{ w.summary }}</p>
